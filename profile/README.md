@@ -4,7 +4,7 @@
 
 <p align="center"><b>Intelligence | Orchestration | Governance</b></p>
 
-We help businesses put AI agents into production: governed, auditable, and with clear cost control. We work mostly with mid-market and regulated businesses in the GCC.
+We help businesses put AI agents into production: governed, auditable, and with clear cost control. We work across the globe with companies running autonomous agents.
 
 This is where we publish reference agents, the tooling around them, and our contributions to the open-source agent ecosystem.
 
