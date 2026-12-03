@@ -13,4 +13,4 @@ We aim to acknowledge reports within 3 working days and to share a fix plan with
 
 ## Scope
 
-Everything in this organisation is reference and demo code that runs on synthetic data. It is not production software. Report anything that could expose secrets, allow code execution, or let an agent bypass its guardrails.
+Everything in this organisation is reference and demo code. It is not production software. Report anything that could expose secrets, allow code execution, or let an agent bypass its guardrails.

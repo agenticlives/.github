@@ -5,7 +5,7 @@ Thanks for your interest. Issues and pull requests are welcome on every public r
 ## Before you open a pull request
 
 1. Open an issue first for anything bigger than a small fix, so we can agree the approach.
-2. Keep to synthetic data. Never add real customer, client or personal data, and never add secrets.
+2. Never add customer, client or personal data, and never add secrets.
 3. Run the repository's tests and linters locally.
 4. Keep each pull request to one change, with a clear description of what and why.
 

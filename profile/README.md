@@ -16,7 +16,7 @@ This is where we publish reference agents, the tooling around them, and our cont
 | **Orchestration** | Multi-agent workflows with human-in-the-loop approval |
 | **Governance** | A lightweight agent control plane: policy checks, audit trail, cost metering, evaluations |
 
-> All demos run on a **fictional company and synthetic data**. No client names, code or data are ever published here.
+> No client names, code or data are ever published here.
 >
 > Code is released under the **Apache-2.0** licence unless a repository says otherwise.
 
